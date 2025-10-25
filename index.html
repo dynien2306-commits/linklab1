@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile — Nguyễn Dy Niên</title>
+  <meta name="description" content="Profile demo - HTML/CSS assignment" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">Nguyễn Dy Niên</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+      <ul id="primary-menu" class="nav-list">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="projects.html">Dự án</a></li>
+        <li><a href="gallery.html">Thư viện</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Liên hệ</a></li>
+        <li><a href="map.html">Bản đồ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="maincontent">
+    <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <h1 id="hero-title">Xin chào — Mình là Niên</h1>
+    <p class="lead">Sinh viên / Developer beginner. Mục tiêu: học HTML, CSS, responsive layout và accessibility.</p>
+    <p><a class="btn" href="projects.html">Xem dự án</a></p>
+  </div>
+
+  <figure class="hero-photo" aria-hidden="false">
+    <img src="assets/img/me.jpg" alt="Ảnh chân dung của Niên" loading="lazy">
+    <figcaption class="sr-only">Ảnh chân dung tác giả</figcaption>
+  </figure>
+</section>
+
+<section class="projects-preview" aria-labelledby="proj-title">
+  <h2 id="proj-title">Dự án nổi bật</h2>
+  <div class="card-grid">
+    <article class="card">
+      <img src="assets/img/project1.jpg" alt="Ảnh dự án 1" loading="lazy">
+      <h3>Hoa Nhà May</h3>
+      <p>Đây là 1 tiệm hoa tươi bán online nhỏ của mình </p>
+      <a href="projects.html">Chi tiết</a>
+    </article>
+
+    <article class="card">
+      <img src="assets/img/project2.jpg" alt="Ảnh dự án 2" loading="lazy">
+      <h3>Tiệm Bé Tí</h3>
+      <p>Đây là tiệm in ảnh nhỏ của mình </p>
+      <a href="projects.html">Chi tiết</a>
+    </article>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; 2025 — Nguyễn Dy Niên. All rights reserved.</p>
+      <p><a href="README.md">README</a> | <a href="contact.html">Liên hệ</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
